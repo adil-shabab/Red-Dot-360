@@ -119,7 +119,7 @@
 }
 
 .single-footer-widget .our-company-info .text-box p {
-    color: #9ea8db;
+    color: white;
     font-size: 15px;
     line-height: 32px;
     font-weight: 700;
@@ -225,7 +225,7 @@
 .footer-widget-links ul li a {
     position: relative;
     display: inline-block;
-    color: #9ea8db;
+    color: white;
     font-size: 15px;
     font-weight: 700;
     font-family: var(--thm-font);
@@ -276,7 +276,7 @@
 }
 
 .footer-widget-quote-box p {
-    color: #9ea8db;
+    color: white;
     font-size: 15px;
     line-height: 30px;
     font-weight: 700;

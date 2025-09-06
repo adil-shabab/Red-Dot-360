@@ -268,7 +268,7 @@ li {
     padding-right: 50px;
     background-color: var(--thm-base);
     color: #ffffff;
-    font-size: 14px;
+    font-size: 17px;
     line-height: 50px;
     font-weight: 700;
     letter-spacing: normal;
@@ -1522,7 +1522,7 @@ select:focus {
 }
 
 .nav-outer.style1 .mobile-nav-toggler {
-    padding: 17px 0 18px;
+    padding: 0px;
 }
 
 .nav-outer.style2 .mobile-nav-toggler {

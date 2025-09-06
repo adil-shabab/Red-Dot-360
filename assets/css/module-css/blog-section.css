@@ -42,7 +42,7 @@
     content: '';
     width: 0;
     height: 0;
-    background-color: rgba(var(--thm-base-rgb), .90);
+    background-color: rgba(var(--thm-base), .90);
     border-radius: 50%;
     -webkit-transform: translate(-100%, -100%);
     transform: translate(-100%, -100%);

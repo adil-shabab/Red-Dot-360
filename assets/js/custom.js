@@ -27,7 +27,7 @@
 // Hide Preloader after 600ms
 function handlePreloader() {
     if ($('.loader-wrap').length) {
-        $('.loader-wrap').delay(600).fadeOut(500); // 600 ms = 0.6 seconds
+        $('.loader-wrap').delay(1000).fadeOut(500); // 600 ms = 0.6 seconds
     }
 }
 

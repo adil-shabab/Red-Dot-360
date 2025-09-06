@@ -700,7 +700,7 @@
         top: 0;
         right: 0;
         background: transparent;
-        margin: 17px 0 18px;
+        margin: 24px 0px 18px;
         z-index: 10;
     }
 
@@ -1487,7 +1487,7 @@
     }
 
     .main-slider .content .big-title h2 {
-        font-size: 40px;
+        font-size: 34px;
     }
 
     .main-slider .content .big-title h2 br {
@@ -1502,15 +1502,52 @@
 
 
 
+    .sec__title h2{
+        font-size: 30px;
+        text-align: center;
+    }
 
 
 
+    .category-section{
+        padding: 30px 0px;
+    }
+
+    .about-style-two, .about-style-three{
+        padding: 30px 0px;
+    }
 
 
+    .category-section .inner-container{
+        padding-bottom: 0px;
+    }
+
+    .sec-title h2{
+        font-size: 35px;
+    }
+
+    .single-features-style2{
+        padding: 0px 25px;
+    }
 
 
+    .image_block_four .image-box .image-2{
+        display: none;
+    }
 
 
+    .features-style2-area{
+        padding: 15px 0px;
+    }
+
+
+    .blog-style1-area{
+        padding: 70px 0px;
+    }
+    
+    .cta-section .text-box h2, .cta-style-two .content-box h2{
+        font-size: 30px;
+    }
 
 
 }
