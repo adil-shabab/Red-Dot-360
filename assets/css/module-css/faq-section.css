@@ -105,10 +105,10 @@
 .accordion-box .block .acc-content {
     position: relative;
     display: none;
-    padding-top: 31px;
-    padding-left: 40px;
+    padding-top: 10px;
+    padding-left: 19px;
     padding-bottom: 28px;
-    padding-right: 30px;
+    padding-right: 19px;
     border: 1px solid #dcdeee;
     border-top: none;
 }

@@ -2,7 +2,11 @@
 /** faq-section **/
 
 .faq-section{
+  padding-bottom: 90px;
   position: relative;
+}
+.faq-section .content_block_two .content-box h2{
+  font-size: 35px;
 }
 
 .image_block_two .image-box .image{
@@ -95,18 +99,21 @@
 
 .content_block_two .content-box .accordion-box .accordion .acc-btn{
   position: relative;
-  padding: 22px 50px 22px 0px;
+  padding: 14px 25px 14px 15px;
   cursor: pointer;
 }
 
 .content_block_two .content-box .accordion-box .accordion .acc-btn h4{
   display: block;
-  font-size: 20px;
-  line-height: 30px;
+  font-size: 18px;
+  line-height: 20px;
 }
 
 .content_block_two .content-box .accordion-box .accordion .acc-content{
-  padding-bottom: 23px;
+  padding-bottom: 10px;
+}
+.content_block_two .content-box .accordion-box .accordion .acc-content p{
+  font-size: 16px;
 }
 
 .content_block_two .content-box .accordion-box .accordion .acc-btn .icon-box{

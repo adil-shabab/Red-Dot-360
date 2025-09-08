@@ -267,11 +267,11 @@
 
 
     .service-details__content .text-box2 .text-box2-single {
-        margin-bottom: 30px;
+        margin-bottom: 12;
     }
 
     .service-details__content .text-box4 .img-box {
-        margin-top: 30px;
+        margin-top: 12px;
     }
 
 
@@ -619,7 +619,7 @@
     }
 
     .service-details__content .text-box4 .img-box {
-        margin-top: 30px;
+        margin-top: 12px;
     }
 
     .service-details__sidebar {
@@ -1129,7 +1129,7 @@
     }
 
     .service-details__content .text-box4 .img-box {
-        margin-top: 30px;
+        margin-top: 12px;
     }
 
     .service-details__sidebar {
@@ -1364,8 +1364,15 @@
         font-size: 70px;
     }
 
-
-
+/* 
+    .cta-style-two .content-box h2 {
+        font-size: 36px;
+        z-index: 11111111;
+        line-height: 60px;
+        color: #fff;
+        margin-bottom: 38px;
+        position: relative;
+    } */
 
 
 

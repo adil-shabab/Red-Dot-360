@@ -207,6 +207,9 @@
     display: block;
     border-bottom: 1px solid #ffffff;
 }
+.view-all-service .service-pages li.active{
+    border: 1px solid var(--thm-base);
+}
 
 .view-all-service .service-pages li:last-child {
     margin-bottom: 0px;
@@ -520,7 +523,7 @@
 .service-details__content .text-box4 {
     position: relative;
     display: block;
-    margin-top: 48px;
+    margin-top: 22px;
 }
 
 .service-details__content .text-box4 .content-box {
@@ -586,5 +589,5 @@
 
 
 .faq-style1__content {
-    margin-top: 60px;
+    margin-top: 40px;
 }
