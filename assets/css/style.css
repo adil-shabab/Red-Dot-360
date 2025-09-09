@@ -3764,11 +3764,11 @@ select:focus {
 
 
 .gallery__section{
-    padding: 70px 0;
+    padding: 70px 0 50px;
 }
 .gallery__section .img__box{
     width: 100%;
-    height: 250px;
+    height: 290px;
 }
 .gallery__section .img__box img{
     width: 100%;
@@ -3781,4 +3781,192 @@ select:focus {
 }
 .service-details__content span{
     color: var(--thm-base);
+}
+
+
+.about___three{
+    margin-top: 70px;
+}
+
+
+.contact_us_section{
+    padding: 70px 0px;
+}
+.contact_us_section .left__section{
+
+}
+.contact_us_section .left__section span{
+    font-family: var(--thm-font);
+    font-size: 17px;
+    font-weight: 600;
+}
+.contact_us_section .left__section h3{
+    font-size: 40px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 45px;
+    font-weight: 700;
+}
+.contact_us_section .left__section p{
+    font-family: var(--thm-font);
+    font-size: 17px;
+    font-weight: 600;
+}
+.contact_us_section .left__section .msg__box{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 29px;
+    align-items: center;
+}
+.contact_us_section .left__section .msg__box i{
+    font-size: 30px;
+    color: var(--thm-base);
+}
+.contact_us_section .left__section .msg__box span{
+    font-size: 18px;
+}
+.contact_us_section .left__section .msg__box h6{
+    font-size: 20px;
+}
+.contact_us_section .left__section .follow_us{
+    margin-top: 50px;
+}
+.contact_us_section .left__section .follow_us h6{
+    font-size: 20px;
+}
+.contact_us_section .left__section .follow_us .social_media_box{
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+.contact_us_section .left__section .follow_us .social_media_box i{
+    font-size: 23px;
+    color: var(--thm-base);
+}
+.contact_us_section .right__section{
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    border-radius: 15px;
+    padding: 25px 20px;
+}
+.contact_us_section .right__section form label{
+    width: 100%;
+    font-size: 15px;
+    margin-bottom: 0px;
+}
+.contact_us_section .right__section form input{
+    width: 100%;
+    border: 1px solid rgb(223, 223, 223);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    padding: 5px 14px;
+}
+.contact_us_section .right__section form textarea{
+    width: 100%;
+    border: 1px solid rgb(223, 223, 223);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    padding: 5px 14px;
+    height: 100px;
+}
+.contact_us_section .right__section button{
+    padding: 8px 20px;
+    background-color: var(--thm-primary);
+    border: 1px solid var(--thm-primary);
+    color: white;
+    font-size: 17px;
+    width: 100%;
+    font-weight: 600;
+    border-radius: 8px;
+    font-family: var(--thm-font);
+    transition: 0.5s ease-in-out;
+}
+.contact_us_section .right__section button:hover{
+    background-color: white;
+    color: var(--thm-primary);
+}
+
+
+.map_iframe_section{
+    width: 100%;
+}
+.map_iframe_section iframe{
+    width: 100%;
+    margin-bottom: -10px;
+    min-height: 400px;
+}
+
+.service___detail{
+    padding: 50px 0;
+}
+.service___detail h3{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.service___detail h5{
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+.service___detail p{
+    font-family: var(--thm-font);
+    font-size: 17px;
+    font-weight: 600;
+}
+.service___detail ul{
+    padding-left: 0px;
+}
+.service___detail ul li{
+    font-family: var(--thm-font);
+    font-weight: 600;
+    font-size: 17px;
+    margin-bottom: 10px;
+    gap: 8px;
+    display: flex;
+    justify-content: flex-start;
+}
+.service___detail ul li span{
+    font-weight: 800;
+    color: black;
+}
+.service___detail ul li i{
+    color: var(--thm-base);
+    margin-top: 8px;
+    font-size: 19px;
+}
+.service___detail .service_bx{
+    background-color: rgba(235, 235, 235, 0.507);
+    padding: 20px 20px;
+    border-radius: 5px;
+}
+.service___detail .service_bx h4{
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.service___detail .service_bx h6{
+    background-color: white;
+    padding: 12px 15px;
+    font-size: 16px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+.service___detail .help__box{
+    background-color: var(--thm-primary);
+    padding: 20px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.service___detail .help__box h6{
+    color: white;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.service___detail .help__box p{
+    line-height: 25px;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    font-family: var(--thm-font);
 }

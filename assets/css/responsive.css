@@ -1557,6 +1557,111 @@
     }
 
 
+    .header-top {
+        padding: 12px 0;
+    }
+
+    .breadcrumb-area .inner-content {
+        padding: 70px 0 100px;
+    }
+
+    .breadcrumb-area .title h2{
+        font-size: 40px;
+    }
+
+
+    .about___three{
+        padding-bottom: 10px;
+        margin-top: 25px;
+    }
+    .service__breadcamp{
+        z-index: 1;
+    }
+
+    
+    .mission___box .ms__box{
+        margin-bottom: 15px;
+    }
+    .mission___box .ms__box h5{
+        font-size: 22px;
+    }
+    .team-page-section .team-block-one .inner-box{
+        margin-bottom: 40px;
+    }
+    .img_____one img{
+        display: none;
+    }
+    .faq-section .content_block_two .content-box h2{
+        font-size: 30px;
+    }
+
+    .service-details-area{
+        padding: 60px 0px 60px;
+    }
+
+    .category-section .inner-container {
+        padding: 20px 0px 20px 0px;
+    }
+
+    .blog-details-page{
+        padding: 55px 0px 55px;
+    }
+
+    .single-sidebar-box {
+        padding: 30px 15px 25px;
+    }
+    .sidebar-title{
+        padding-bottom: 10px;
+    }
+
+
+    .thm-sidebar-box{
+        padding-top: 40px;
+    }
+
+
+
+
+
+
+    
+    .contact_us_section{
+        padding: 60px 0px;
+    }
+
+
+    .contact_us_section .left__section h3{
+        font-size: 30px;
+        margin-top: 7px;
+    }
+
+    .contact_us_section .left__section .follow_us{
+        margin-top: 30px;
+    }
+    
+
+
+
+    .map_iframe_section{
+        width: 100%;
+    }
+    .map_iframe_section iframe{
+        width: 100%;
+        min-height: 400px;
+    }
+
+
+    .service-block-one .inner-box{
+        min-height: unset;
+    }
+
+    .service___detail .service_bx{
+        display: none;
+    }
+
+    .contact_us_section .right__section{
+        margin-top: 50px;
+    }
 }
 
 

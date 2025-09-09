@@ -2,7 +2,7 @@
 /** category-section **/
 
 .category-section{
-  padding: 70px 0px;
+  padding: 40px 0px;
   position: relative;
 }
 
@@ -90,17 +90,19 @@
   margin-bottom: 25px;
 }
 
-.category-block-one .inner-box .btn__box a{
+.category-block-one .inner-box .btn__box a {
   display: inline-block;
   font-size: 16px;
   position: relative;
   z-index: 111;
   line-height: 24px;
-  color: var(--title-color);
+  color: black;
+  font-family: var(--thm-font);
   font-weight: 600;
   background: #fff;
   padding: 13px 30px;
-  border-radius: 4px;
+  border-radius: 6px;
+  border: 1px solid #db2027;
 }
 
 .category-block-one .inner-box .btn-box a:hover{
