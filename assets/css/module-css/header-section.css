@@ -341,7 +341,7 @@
     color: #797989;
     font-size: 16px;
     line-height: 20px;
-    font-weight: 700;
+    font-weight: 500;
     text-transform: capitalize;
     transition: all 500ms ease;
     font-family: var(--thm-font);
@@ -350,6 +350,7 @@
 }
 .main-menu .navigation>li>a.active {
     color: var(--thm-base);
+    font-weight: 700;
 }
 
 .main-menu .navigation>li:hover>a,

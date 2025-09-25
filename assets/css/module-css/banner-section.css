@@ -49,9 +49,9 @@
 }
 
 .main-slider .active .slide .image-layer {
-    -webkit-transform: scale(1.15);
-    -ms-transform: scale(1.15);
-    transform: scale(1.15);
+    -webkit-transform: scale(1.02);
+    -ms-transform: scale(1.02);
+    transform: scale(1.02);
 }
 
 .main-slider .slide .image-layer:before {
@@ -60,7 +60,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    content: "";
+    /* content: ""; */
     background-color: var(--thm-primary);
     opacity: 0.50;
     z-index: -1;
@@ -76,9 +76,9 @@
 }
 
 .main-slider .active .slide .image-layer {
-    -webkit-transform: scale(1.5);
-    -ms-transform: scale(1.5);
-    transform: scale(1.5);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
 }
 
 .main-slider .slide {
@@ -181,7 +181,7 @@
 
 .main-slider .content .big-title h2 {
     color: #ffffff;
-    font-size: 80px;
+    font-size: 65px;
     line-height: 1.1em;
     font-weight: 700;
     text-transform: none;
@@ -196,7 +196,7 @@
     line-height: 0;
     margin-top: 45px;
     opacity: 0;
-    -webkit-transform: perspective(400px) rotateY(0deg) translateY(80px);
+    /* -webkit-transform: perspective(400px) rotateY(0deg) translateY(80px);
     -ms-transform: perspective(400px) rotateY(0deg) translateY(80px);
     transform: perspective(400px) rotateY(0deg) translateY(80px);
     -webkit-transform-origin: bottom;
@@ -206,7 +206,7 @@
     -moz-transition: all 1500ms ease;
     -ms-transition: all 1500ms ease;
     -o-transition: all 1500ms ease;
-    transition: all 1500ms ease;
+    transition: all 1500ms ease; */
     z-index: 10;
 }
 

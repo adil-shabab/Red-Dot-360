@@ -334,9 +334,9 @@
 }
 
 .footer-bottom .bottom-inner .copyright p {
-    color: #9ea8db;
+    color: white;
     font-size: 16px;
-    font-weight: 700;
+    font-weight: 400;
     font-family: var(--thm-font);
     margin: 0;
 }
